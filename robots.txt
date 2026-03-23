@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://avant-referral-code-7777.vercel.app/sitemap.xml
