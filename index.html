@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Avant Protocol Referral Code: 7777 | Avalanche LST Rewards</title>
-    <meta name="description" content="Use Avant Protocol referral code 7777 on Avalanche. Earn bonus multipliers, points, and maximize your AVAX staking rewards.">
+    <title>Avant Protocol Referral Code: 7777 | Maximize Your AVAX Rewards</title>
+    <meta name="description" content="Use Avant Protocol referral code 7777 on Avalanche. Unlock exclusive bonus multipliers, earn points, and maximize your $AVAX staking yield.">
     <link rel="canonical" href="https://avant-referral-code-7777.vercel.app/"/>
     
     <!-- SEO & Verification -->
@@ -13,17 +13,17 @@
 
     <style>
         :root {
-            --avax-red: #E84142;
-            --avax-dark: #222222;
-            --bg-gradient: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+            --primary-red: #E84142; /* Avalanche Red */
+            --dark-navy: #0F172A;
+            --bg-gradient: linear-gradient(135deg, #F8FAFC 0%, #E2E8F0 100%);
             --card-bg: rgba(255, 255, 255, 0.98);
-            --text-main: #1A1A1A;
-            --text-sub: #666666;
+            --text-main: #1E293B;
+            --text-sub: #64748B;
         }
 
         body {
             margin: 0;
-            font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
             background: var(--bg-gradient);
             display: flex;
             justify-content: center;
@@ -34,80 +34,83 @@
 
         .container {
             width: 100%;
-            max-width: 450px;
+            max-width: 460px;
             padding: 20px;
         }
 
         .card {
             background: var(--card-bg);
-            padding: 45px 35px;
+            padding: 50px 40px;
             border-radius: 32px;
             text-align: center;
-            box-shadow: 0 25px 50px rgba(232, 65, 66, 0.1);
-            border: 1px solid rgba(232, 65, 66, 0.05);
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 25px 50px -12px rgba(232, 65, 66, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
         }
 
         .card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 30px 60px rgba(232, 65, 66, 0.15);
+            transform: translateY(-10px);
+            box-shadow: 0 35px 60px -15px rgba(232, 65, 66, 0.2);
         }
 
         .badge {
             display: inline-block;
-            padding: 6px 14px;
-            background: #FFF0F0;
-            color: var(--avax-red);
+            padding: 8px 16px;
+            background: #FFF1F2;
+            color: var(--primary-red);
             border-radius: 100px;
             font-size: 12px;
             font-weight: 800;
-            margin-bottom: 20px;
-            letter-spacing: 0.5px;
+            margin-bottom: 24px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
             border: 1px solid rgba(232, 65, 66, 0.1);
         }
 
         h1 {
-            font-size: 28px;
+            font-size: 30px;
             font-weight: 900;
             margin: 0 0 12px 0;
-            color: var(--avax-dark);
+            color: var(--dark-navy);
+            letter-spacing: -0.5px;
         }
 
         p.subtitle {
-            font-size: 15px;
+            font-size: 16px;
             color: var(--text-sub);
             line-height: 1.6;
             margin-bottom: 35px;
-            word-break: keep-all;
         }
 
         .code-box {
-            background: #FDFDFD;
-            border: 2px dashed #E2E8F0;
-            border-radius: 20px;
-            padding: 25px;
-            margin-bottom: 30px;
-            transition: all 0.2s;
+            background: #F1F5F9;
+            border: 2px dashed #CBD5E1;
+            border-radius: 24px;
+            padding: 28px;
+            margin-bottom: 32px;
+            position: relative;
+            transition: all 0.3s ease;
         }
 
         .code-box:hover {
-            border-color: var(--avax-red);
-            background: #FFFBFB;
+            border-color: var(--primary-red);
+            background: #FFFFFF;
         }
 
         .code-label {
             font-size: 12px;
             color: #94A3B8;
-            font-weight: 600;
+            font-weight: 700;
             text-transform: uppercase;
             margin-bottom: 8px;
+            letter-spacing: 1.5px;
         }
 
         .code-value {
-            font-size: 42px;
+            font-size: 48px;
             font-weight: 900;
-            color: var(--avax-red);
-            letter-spacing: 6px;
+            color: var(--primary-red);
+            letter-spacing: 8px;
         }
 
         .btn-group {
@@ -120,7 +123,7 @@
             width: 100%;
             padding: 18px;
             border: none;
-            border-radius: 18px;
+            border-radius: 20px;
             font-size: 16px;
             font-weight: 700;
             cursor: pointer;
@@ -128,9 +131,9 @@
         }
 
         .btn-copy {
-            background: var(--avax-red);
+            background: var(--primary-red);
             color: white;
-            box-shadow: 0 6px 20px rgba(232, 65, 66, 0.25);
+            box-shadow: 0 8px 20px rgba(232, 65, 66, 0.3);
         }
 
         .btn-copy:hover {
@@ -138,30 +141,35 @@
             transform: scale(1.02);
         }
 
+        .btn-copy:active {
+            transform: scale(0.98);
+        }
+
         .btn-link {
             background: white;
-            color: var(--avax-dark);
-            border: 1.5px solid #E2E8F0;
+            color: var(--dark-navy);
+            border: 2px solid #F1F5F9;
         }
 
         .btn-link:hover {
             background: #F8FAFC;
-            border-color: var(--avax-dark);
+            border-color: var(--dark-navy);
         }
 
         .info-section {
-            margin-top: 35px;
+            margin-top: 40px;
             text-align: left;
             background: #F8FAFC;
             padding: 24px;
             border-radius: 24px;
+            border: 1px solid #F1F5F9;
         }
 
         .info-title {
             font-size: 14px;
             font-weight: 800;
             margin-bottom: 12px;
-            color: var(--avax-dark);
+            color: var(--dark-navy);
             display: flex;
             align-items: center;
         }
@@ -170,8 +178,8 @@
             content: "";
             width: 4px;
             height: 14px;
-            background: var(--avax-red);
-            margin-right: 8px;
+            background: var(--primary-red);
+            margin-right: 10px;
             border-radius: 2px;
         }
 
@@ -179,14 +187,21 @@
             font-size: 13px;
             color: var(--text-sub);
             margin-bottom: 10px;
+            display: flex;
+            align-items: flex-start;
             line-height: 1.4;
+        }
+
+        .info-item span {
+            margin-right: 8px;
+            color: var(--primary-red);
         }
 
         .footer {
             margin-top: 30px;
             font-size: 12px;
             color: #94A3B8;
-            letter-spacing: -0.2px;
+            font-weight: 500;
         }
     </style>
 </head>
@@ -194,9 +209,9 @@
 
 <div class="container">
     <div class="card">
-        <div class="badge">AVALANCHE VOYAGE SEASON 1</div>
+        <div class="badge">Voyage Season 1 Live</div>
         <h1>Avant Protocol</h1>
-        <p class="subtitle">아발란체 생태계 차세대 LST의 시작,<br>지금 참여하고 보너스 포인트를 선점하세요.</p>
+        <p class="subtitle">The next-gen Liquid Staking on Avalanche.<br>Join now to secure your bonus points.</p>
 
         <div class="code-box">
             <div class="code-label">Referral Code</div>
@@ -204,19 +219,19 @@
         </div>
 
         <div class="btn-group">
-            <button class="btn-copy" onclick="copyCode()">코드 복사하고 시작하기</button>
-            <button class="btn-link" onclick="goLink()">공식 앱 방문하기</button>
+            <button class="btn-copy" onclick="copyCode()">Copy Code & Start</button>
+            <button class="btn-link" onclick="goLink()">Launch App</button>
         </div>
 
         <div class="info-section">
-            <div class="info-title">Avant Protocol 핵심 혜택</div>
-            <div class="info-item">• 시즌 1 한정 포인트 멀티플라이어 즉시 적용</div>
-            <div class="info-item">• AVAX 스테이킹을 통한 유동성 확보 및 추가 수익</div>
-            <div class="info-item">• 레퍼럴 활동을 통한 영구적 포인트 공유 시스템</div>
+            <div class="info-title">Why Join Avant?</div>
+            <div class="info-item"><span>✦</span> Exclusive Season 1 Point Multipliers</div>
+            <div class="info-item"><span>✦</span> Maximize $AVAX Yield with Liquid Staking</div>
+            <div class="info-item"><span>✦</span> Permanent Point Sharing via Referrals</div>
         </div>
 
         <div class="footer">
-            © 2026 Avant Protocol on Avalanche.
+            © 2026 Avant Protocol | Powered by Avalanche
         </div>
     </div>
 </div>
@@ -226,10 +241,11 @@ function copyCode() {
     const code = document.getElementById('refCode').innerText;
     navigator.clipboard.writeText(code).then(() => {
         const btn = document.querySelector('.btn-copy');
-        btn.innerText = "복사 완료! ✨";
-        btn.style.background = "#222222";
+        const originalText = btn.innerText;
+        btn.innerText = "Copied! ✨";
+        btn.style.background = "#0F172A";
         setTimeout(() => {
-            btn.innerText = "코드 복사하고 시작하기";
+            btn.innerText = originalText;
             btn.style.background = "#E84142";
         }, 2000);
     });
